@@ -1,0 +1,1154 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TRINITY ART | Digital — Mantenimiento de Redes, Contenido Visual y Páginas Web</title>
+  <meta name="description" content="División digital de TRINITY ART en Panamá: Mantenimiento de redes en Facebook e Instagram, creación de contenido visual y desarrollo de landing pages de pago único." />
+
+  <!-- Google Fonts: Playfair Display (Serif) & Inter / Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Plus Jakarta Sans', 'sans-serif'],
+            serif: ['Playfair Display', 'serif'],
+          },
+          colors: {
+            sangre: {
+              DEFAULT: '#9E1B1B',
+              dark: '#6B0F0F',
+              light: '#DC2626',
+            },
+            viento: {
+              DEFAULT: '#38BDF8',
+              dark: '#0284C7',
+              light: '#E0F2FE',
+            },
+            agua: {
+              DEFAULT: '#0B4F6C',
+              dark: '#032B3D',
+              light: '#01BAEF',
+            }
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    body {
+      background-color: #020617; /* slate-950 */
+      color: #F8FAFC;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+    }
+    .brand-gradient-text {
+      background: linear-gradient(to right, #DC2626, #01BAEF, #38BDF8);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .brand-glow-sangre {
+      box-shadow: 0 10px 30px -5px rgba(158, 27, 27, 0.25);
+    }
+    .brand-glow-viento {
+      box-shadow: 0 10px 30px -5px rgba(56, 189, 248, 0.2);
+    }
+    .tab-active {
+      background: linear-gradient(135deg, #9E1B1B 0%, #DC2626 100%);
+      color: #ffffff;
+      border-color: #DC2626;
+      box-shadow: 0 6px 20px rgba(158, 27, 27, 0.35);
+    }
+  </style>
+</head>
+<body class="min-h-full flex flex-col antialiased selection:bg-amber-500 selection:text-slate-950">
+
+  <!-- Barra Superior del Ecosistema TRINITY ART -->
+  <div class="bg-slate-950 border-b border-sangre/40 text-slate-300 text-xs py-2 px-4">
+    <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
+      <div class="flex items-center gap-2">
+        <span class="w-2 h-2 rounded-full bg-viento animate-pulse"></span>
+        <span>Ecosistema <strong class="text-white font-semibold">TRINITY ART</strong> · Panamá</span>
+      </div>
+      <div class="flex items-center gap-3 sm:gap-5">
+        <a href="https://trinity-art-landing.vercel.app/" target="_blank" rel="noopener noreferrer" class="hover:text-viento transition-colors inline-flex items-center gap-1 font-medium">
+          <span>1. Joyería &amp; Catálogo Artesanal</span>
+          <i data-lucide="arrow-up-right" class="w-3 h-3 text-viento"></i>
+        </a>
+        <span class="text-slate-700">|</span>
+        <a href="https://trinity-art-academic.vercel.app/" target="_blank" rel="noopener noreferrer" class="hover:text-viento transition-colors inline-flex items-center gap-1 font-medium">
+          <span>2. Trinity Art Academic (LMS)</span>
+          <i data-lucide="arrow-up-right" class="w-3 h-3 text-viento"></i>
+        </a>
+        <span class="text-slate-700 hidden sm:inline">|</span>
+        <span class="text-viento font-bold hidden sm:inline">3. División Digital (Actual)</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Header Principal con Logo Oficial Trinity Art -->
+  <header class="sticky top-0 z-40 w-full backdrop-blur-xl bg-slate-950/90 border-b border-sangre/40 shadow-2xl">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        
+        <!-- Logo Oficial Trinity Art con gradiente Sangre -> Agua -> Viento -->
+        <a href="#" class="flex items-center gap-3 group">
+          <div class="w-11 h-11 rounded-2xl bg-gradient-to-tr from-sangre via-agua-light to-viento p-[2px] shadow-lg shadow-sangre/20 group-hover:scale-105 transition-transform">
+            <div class="w-full h-full bg-slate-950 rounded-[14px] flex items-center justify-center text-viento">
+              <i data-lucide="palette" class="w-6 h-6 group-hover:rotate-12 transition-transform text-viento"></i>
+            </div>
+          </div>
+          <div>
+            <div class="flex items-center gap-1.5">
+              <span class="font-serif font-bold text-xl text-white tracking-wide">TRINITY</span>
+              <span class="font-sans font-light text-xl text-viento">ART</span>
+              <span class="ml-1.5 px-2 py-0.5 text-[10px] font-bold uppercase tracking-wider rounded bg-sangre/20 text-rose-300 border border-sangre/50">
+                Digital
+              </span>
+            </div>
+            <p class="text-[10px] tracking-widest uppercase text-slate-300 font-bold">
+              Tradición · Creatividad · Innovación
+            </p>
+          </div>
+        </a>
+
+        <!-- Enlaces Desktop -->
+        <nav class="hidden lg:flex items-center gap-3 text-xs font-semibold text-slate-200">
+          <a href="#soluciones" class="flex items-center gap-1.5 hover:text-viento transition-all bg-slate-900/90 hover:bg-slate-800 px-3.5 py-2 rounded-xl border border-slate-800 hover:border-viento/40">
+            <i data-lucide="sparkles" class="w-4 h-4 text-viento"></i>
+            <span>Menú de Soluciones</span>
+          </a>
+          <a href="#planes" class="flex items-center gap-1.5 hover:text-viento transition-all bg-slate-900/90 hover:bg-slate-800 px-3.5 py-2 rounded-xl border border-slate-800 hover:border-viento/40">
+            <i data-lucide="tag" class="w-4 h-4 text-agua-light"></i>
+            <span>Planes y Precios</span>
+          </a>
+          <a href="#como-trabajamos" class="flex items-center gap-1.5 hover:text-viento transition-all bg-slate-900/90 hover:bg-slate-800 px-3.5 py-2 rounded-xl border border-slate-800 hover:border-viento/40">
+            <i data-lucide="shield-check" class="w-4 h-4 text-sangre-light"></i>
+            <span>Cómo trabajamos</span>
+          </a>
+          <a href="#cotizador" class="flex items-center gap-1.5 hover:text-viento transition-all bg-slate-900/90 hover:bg-slate-800 px-3.5 py-2 rounded-xl border border-slate-800 hover:border-viento/40">
+            <i data-lucide="calculator" class="w-4 h-4 text-viento"></i>
+            <span>Cotizador</span>
+          </a>
+        </nav>
+
+        <!-- CTA Header WhatsApp & Menú Móvil -->
+        <div class="flex items-center gap-3">
+          <button onclick="openWhatsAppGeneral()" class="flex items-center gap-2 px-5 py-2.5 rounded-2xl bg-gradient-to-r from-sangre to-sangre-light hover:scale-105 text-white font-bold text-xs shadow-lg shadow-sangre/30 transition-all cursor-pointer">
+            <i data-lucide="message-circle" class="w-4 h-4"></i>
+            <span>Cotizar Proyecto</span>
+          </button>
+          <button id="mobile-menu-btn" aria-label="Abrir menú" class="lg:hidden p-2 rounded-xl bg-slate-900 border border-slate-800 text-viento hover:text-white transition-colors">
+            <i data-lucide="menu" class="w-6 h-6"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Menú Móvil Desplegable -->
+    <div id="mobile-menu" class="hidden lg:hidden bg-slate-950 border-b border-sangre/40 px-4 pt-3 pb-6 space-y-2">
+      <a href="#soluciones" class="block px-3 py-2 rounded-lg text-sm font-medium text-slate-200 hover:bg-slate-900 hover:text-viento">Menú de Soluciones</a>
+      <a href="#planes" class="block px-3 py-2 rounded-lg text-sm font-medium text-slate-200 hover:bg-slate-900 hover:text-viento">Planes y Precios</a>
+      <a href="#como-trabajamos" class="block px-3 py-2 rounded-lg text-sm font-medium text-slate-200 hover:bg-slate-900 hover:text-viento">Cómo trabajamos</a>
+      <a href="#cotizador" class="block px-3 py-2 rounded-lg text-sm font-medium text-slate-200 hover:bg-slate-900 hover:text-viento">Cotizador Interactivo</a>
+      <div class="pt-3 mt-2 border-t border-slate-800 space-y-2 px-3">
+        <p class="text-[11px] uppercase tracking-wider text-slate-400 font-bold">Otras plataformas TRINITY ART</p>
+        <a href="https://trinity-art-landing.vercel.app/" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between py-1.5 text-xs text-viento hover:underline">
+          <span>Catálogo Artesanal</span>
+          <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+        </a>
+        <a href="https://trinity-art-academic.vercel.app/" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between py-1.5 text-xs text-viento hover:underline">
+          <span>Imperio Academy (LMS)</span>
+          <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="relative overflow-hidden bg-slate-950 py-16 lg:py-24 border-b border-sangre/30">
+    <!-- Luces de fondo oficiales: Sangre y Agua-Light -->
+    <div class="absolute top-0 right-1/4 w-96 h-96 bg-sangre/20 rounded-full blur-3xl pointer-events-none animate-pulse"></div>
+    <div class="absolute bottom-0 left-1/4 w-96 h-96 bg-agua-light/15 rounded-full blur-3xl pointer-events-none"></div>
+
+    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex justify-center mb-6">
+        <div class="inline-flex items-center gap-2 px-5 py-2 rounded-full bg-slate-900/90 border border-viento/40 text-viento text-xs font-semibold backdrop-blur-md shadow-xl">
+          <i data-lucide="award" class="w-4 h-4 text-viento"></i>
+          <span>TRINITY ART · División Digital en Panamá</span>
+        </div>
+      </div>
+
+      <div class="text-center max-w-4xl mx-auto">
+        <h1 class="text-3xl sm:text-5xl lg:text-6xl font-serif font-bold tracking-tight text-white leading-[1.15]">
+          Soluciones Digitales, Contenido y Web: <span class="brand-gradient-text">Tradición, Creatividad e Innovación</span>
+        </h1>
+        <p class="mt-6 text-base sm:text-lg text-slate-300 font-sans leading-relaxed max-w-3xl mx-auto">
+          Mantén tus redes activas con orden constante, proyecta una imagen visual impecable diseñada a medida y recibe consultas directas con páginas web rápidas y listas para vender.
+        </p>
+
+        <!-- Botones de Acción -->
+        <div class="mt-10 flex flex-col sm:flex-row items-center justify-center gap-4">
+          <a href="#planes" class="w-full sm:w-auto flex items-center justify-center gap-2 px-7 py-4 rounded-2xl bg-gradient-to-r from-sangre to-sangre-light hover:scale-105 text-white font-bold text-sm shadow-lg shadow-sangre/30 transition-all">
+            <span>Explorar Planes y Precios</span>
+            <i data-lucide="arrow-down" class="w-4 h-4"></i>
+          </a>
+          <button onclick="openWhatsAppGeneral()" class="w-full sm:w-auto flex items-center justify-center gap-2 px-7 py-4 rounded-2xl bg-slate-900/90 hover:bg-slate-800 text-slate-200 hover:text-white font-semibold text-sm border border-slate-800 hover:border-viento/40 transition-all cursor-pointer">
+            <i data-lucide="message-circle" class="w-4 h-4 text-viento"></i>
+            <span>Consultar por WhatsApp</span>
+          </button>
+        </div>
+
+        <!-- Indicadores de Confianza -->
+        <div class="mt-12 pt-8 border-t border-slate-800/80 grid grid-cols-1 sm:grid-cols-3 gap-4 text-xs text-slate-400 max-w-3xl mx-auto">
+          <div class="flex items-center justify-center gap-2">
+            <i data-lucide="check-circle-2" class="w-4 h-4 text-viento shrink-0"></i>
+            <span>Operación 100% remota y ágil</span>
+          </div>
+          <div class="flex items-center justify-center gap-2">
+            <i data-lucide="check-circle-2" class="w-4 h-4 text-viento shrink-0"></i>
+            <span>Pago único por paquete o proyecto</span>
+          </div>
+          <div class="flex items-center justify-center gap-2">
+            <i data-lucide="check-circle-2" class="w-4 h-4 text-viento shrink-0"></i>
+            <span>Precios transparentes en USD ($)</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Menú de Soluciones (En 3 líneas directas) -->
+  <section id="soluciones" class="py-20 bg-slate-950 border-b border-sangre/30">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-12">
+        <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-sangre/20 border border-sangre/40 text-rose-300 text-xs font-bold tracking-widest uppercase mb-4 shadow-sm">
+          <i data-lucide="sparkles" class="w-3.5 h-3.5 text-viento"></i>
+          <span>El Menú de Soluciones</span>
+        </div>
+        <h2 class="text-3xl sm:text-5xl font-serif font-bold text-white tracking-tight">
+          Tres vías directas para impulsar tu negocio
+        </h2>
+        <p class="mt-3 text-sm text-slate-300 max-w-2xl mx-auto">
+          Lenguaje claro y orientado a resultados, sin rodeos ni términos complejos.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-6xl mx-auto">
+        <!-- Vía 1: Redes Sociales -->
+        <div class="rounded-3xl p-7 bg-slate-900/90 border border-sangre/40 hover:border-sangre transition-all duration-300 shadow-xl group flex flex-col justify-between cursor-pointer hover:scale-[1.02]">
+          <div>
+            <div class="w-12 h-12 rounded-2xl bg-sangre/20 border border-sangre/50 flex items-center justify-center text-sangre-light">
+              <i data-lucide="calendar-check" class="w-6 h-6"></i>
+            </div>
+            <span class="block mt-4 text-[11px] font-bold uppercase tracking-wider text-slate-400">01 · Constancia</span>
+            <h3 class="mt-1 text-xl font-serif font-bold text-white group-hover:text-sangre-light transition-colors">
+              Mantenimiento y programación de redes
+            </h3>
+            <p class="mt-2 text-xs text-slate-300 leading-relaxed">
+              Organización y publicación constante en Facebook e Instagram con el material que ya tiene el negocio.
+            </p>
+          </div>
+          <div class="mt-6 pt-4 border-t border-slate-800 flex items-center justify-between">
+            <span class="text-xs font-bold text-sangre-light">Desde $80/mes</span>
+            <a href="#planes" onclick="selectTab('redes')" class="text-xs font-bold text-rose-300 hover:text-white flex items-center gap-1">
+              <span>Ver planes</span>
+              <i data-lucide="arrow-right" class="w-4 h-4"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Vía 2: Contenido Visual -->
+        <div class="rounded-3xl p-7 bg-slate-900/90 border border-agua-light/40 hover:border-agua-light transition-all duration-300 shadow-xl group flex flex-col justify-between cursor-pointer hover:scale-[1.02]">
+          <div>
+            <div class="w-12 h-12 rounded-2xl bg-agua/40 border border-agua-light/50 flex items-center justify-center text-agua-light">
+              <i data-lucide="sparkles" class="w-6 h-6"></i>
+            </div>
+            <span class="block mt-4 text-[11px] font-bold uppercase tracking-wider text-slate-400">02 · Impacto Visual</span>
+            <h3 class="mt-1 text-xl font-serif font-bold text-white group-hover:text-agua-light transition-colors">
+              Creación de contenido visual
+            </h3>
+            <p class="mt-2 text-xs text-slate-300 leading-relaxed">
+              Producción de piezas gráficas y audiovisuales diseñadas a medida para sus campañas y promociones.
+            </p>
+          </div>
+          <div class="mt-6 pt-4 border-t border-slate-800 flex items-center justify-between">
+            <span class="text-xs font-bold text-agua-light">Packs desde $95</span>
+            <a href="#planes" onclick="selectTab('contenido')" class="text-xs font-bold text-agua-light hover:text-white flex items-center gap-1">
+              <span>Ver packs</span>
+              <i data-lucide="arrow-right" class="w-4 h-4"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Vía 3: Páginas Web -->
+        <div class="rounded-3xl p-7 bg-slate-900/90 border border-viento/40 hover:border-viento transition-all duration-300 shadow-xl group flex flex-col justify-between cursor-pointer hover:scale-[1.02]">
+          <div>
+            <div class="w-12 h-12 rounded-2xl bg-viento/20 border border-viento/50 flex items-center justify-center text-viento">
+              <i data-lucide="layout-template" class="w-6 h-6"></i>
+            </div>
+            <span class="block mt-4 text-[11px] font-bold uppercase tracking-wider text-slate-400">03 · Conversión Web</span>
+            <h3 class="mt-1 text-xl font-serif font-bold text-white group-hover:text-viento transition-colors">
+              Páginas web / Landing pages
+            </h3>
+            <p class="mt-2 text-xs text-slate-300 leading-relaxed">
+              Desarrollo de páginas de aterrizaje rápidas y optimizadas para recibir consultas y reservas directas.
+            </p>
+          </div>
+          <div class="mt-6 pt-4 border-t border-slate-800 flex items-center justify-between">
+            <span class="text-xs font-bold text-viento">De $150 a $350</span>
+            <a href="#planes" onclick="selectTab('web')" class="text-xs font-bold text-viento hover:text-white flex items-center gap-1">
+              <span>Ver versiones</span>
+              <i data-lucide="arrow-right" class="w-4 h-4"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Catálogo de Planes y Precios -->
+  <section id="planes" class="py-20 bg-slate-950 border-b border-slate-800/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-10">
+        <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-slate-900/90 border border-viento/40 text-viento text-xs font-bold tracking-widest uppercase mb-4">
+          <i data-lucide="tag" class="w-3.5 h-3.5"></i>
+          <span>Catálogo de Precios Oficiales (USD $)</span>
+        </div>
+        <h2 class="text-3xl sm:text-5xl font-serif font-bold text-white tracking-tight">
+          Planes y Precios por Categoría
+        </h2>
+        <p class="mt-3 text-sm text-slate-300">
+          Selecciona el alcance exacto para tu marca o proyecto.
+        </p>
+      </div>
+
+      <!-- Filtros de Categoría -->
+      <div class="flex flex-wrap items-center justify-center gap-2.5 mb-14">
+        <button onclick="selectTab('all')" id="tab-all" class="tab-btn tab-active px-5 py-2.5 rounded-xl text-xs font-bold border border-sangre/40 transition-all cursor-pointer">
+          Todos los Servicios
+        </button>
+        <button onclick="selectTab('redes')" id="tab-redes" class="tab-btn bg-slate-900 text-slate-300 hover:text-white px-5 py-2.5 rounded-xl text-xs font-semibold border border-slate-800 transition-all cursor-pointer">
+          Redes Sociales
+        </button>
+        <button onclick="selectTab('contenido')" id="tab-contenido" class="tab-btn bg-slate-900 text-slate-300 hover:text-white px-5 py-2.5 rounded-xl text-xs font-semibold border border-slate-800 transition-all cursor-pointer">
+          Contenido Visual
+        </button>
+        <button onclick="selectTab('web')" id="tab-web" class="tab-btn bg-slate-900 text-slate-300 hover:text-white px-5 py-2.5 rounded-xl text-xs font-semibold border border-slate-800 transition-all cursor-pointer">
+          Landing Pages
+        </button>
+      </div>
+
+      <div class="space-y-16">
+        <!-- 1. Mantenimiento y Programación de Redes -->
+        <div id="cat-redes" class="pricing-category">
+          <div class="flex flex-col lg:flex-row lg:items-end justify-between mb-8 pb-4 border-b border-slate-800 gap-4">
+            <div>
+              <span class="text-xs font-bold uppercase tracking-wider text-sangre-light">Categoría 01 · Facebook e Instagram</span>
+              <h3 class="font-serif font-bold text-2xl sm:text-3xl text-white mt-1">
+                Mantenimiento y Programación de Redes
+              </h3>
+              <p class="text-xs text-slate-400 mt-1">
+                Modalidad 100% remota con material provisto por el negocio (sin visitas presenciales ni grabación en sitio).
+              </p>
+            </div>
+            <!-- Aviso Instalación $75 -->
+            <div class="inline-flex items-center gap-2 bg-sangre/20 border border-sangre/40 text-rose-200 px-4 py-2.5 rounded-2xl text-xs font-semibold shrink-0">
+              <i data-lucide="wrench" class="w-4 h-4 text-sangre-light shrink-0"></i>
+              <span>Instalación inicial: $75 (pago único en cualquiera de los 3 planes)</span>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <!-- Plan Básico -->
+            <div class="bg-slate-900 border border-slate-800 rounded-3xl p-6 flex flex-col justify-between shadow-xl hover:border-slate-700 transition-all">
+              <div>
+                <div class="flex items-center justify-between mb-3">
+                  <span class="text-xs font-bold uppercase tracking-wider text-slate-400">Nivel 1</span>
+                  <span class="text-xs font-semibold bg-slate-800 text-slate-300 px-2.5 py-1 rounded-lg">12 al mes</span>
+                </div>
+                <h4 class="font-serif font-bold text-xl text-white mb-2">Plan Básico</h4>
+                <div class="my-4 pb-4 border-b border-slate-800">
+                  <div class="flex items-baseline gap-1.5">
+                    <span class="font-extrabold text-4xl text-white">$80</span>
+                    <span class="text-slate-400 text-sm font-medium">/ mes</span>
+                  </div>
+                  <p class="text-[11px] text-rose-300 mt-1">+ $75 instalación inicial (pago único)</p>
+                </div>
+                <p class="text-xs text-slate-300 leading-relaxed mb-6">
+                  3 publicaciones por semana (12 al mes) en FB e IG + redacción de copies.
+                </p>
+              </div>
+              <div class="space-y-2">
+                <button onclick="requestSinglePlan('Mantenimiento de Redes — Plan Básico ($80/mes + $75 instalación única)')" class="w-full py-3 px-4 rounded-xl bg-slate-800 hover:bg-slate-700 text-white font-semibold text-xs border border-slate-700 transition-colors cursor-pointer">
+                  Solicitar Plan Básico
+                </button>
+                <button onclick="addToCalculator('redes', 'basico')" class="w-full py-2 px-4 rounded-xl text-viento hover:bg-slate-800/50 text-xs font-medium transition-colors cursor-pointer">
+                  + Agregar al cotizador
+                </button>
+              </div>
+            </div>
+
+            <!-- Plan Crecimiento (Destacado) -->
+            <div class="bg-slate-900 border-2 border-sangre-light rounded-3xl p-6 flex flex-col justify-between shadow-2xl relative brand-glow-sangre">
+              <div class="absolute -top-3 left-1/2 -translate-x-1/2 bg-gradient-to-r from-sangre to-sangre-light text-white text-[10px] font-extrabold uppercase tracking-wider px-3.5 py-1 rounded-full shadow-md">
+                Más Elegido
+              </div>
+              <div>
+                <div class="flex items-center justify-between mb-3">
+                  <span class="text-xs font-bold uppercase tracking-wider text-rose-300">Nivel 2</span>
+                  <span class="text-xs font-semibold bg-sangre/20 text-rose-300 px-2.5 py-1 rounded-lg">20 al mes</span>
+                </div>
+                <h4 class="font-serif font-bold text-xl text-white mb-2">Plan Crecimiento</h4>
+                <div class="my-4 pb-4 border-b border-slate-800">
+                  <div class="flex items-baseline gap-1.5">
+                    <span class="font-extrabold text-4xl text-white">$135</span>
+                    <span class="text-slate-400 text-sm font-medium">/ mes</span>
+                  </div>
+                  <p class="text-[11px] text-rose-300 mt-1">+ $75 instalación inicial (pago único)</p>
+                </div>
+                <p class="text-xs text-slate-300 leading-relaxed mb-6">
+                  5 publicaciones por semana (20 al mes) en FB e IG + adaptación de historias y reporte mensual.
+                </p>
+              </div>
+              <div class="space-y-2">
+                <button onclick="requestSinglePlan('Mantenimiento de Redes — Plan Crecimiento ($135/mes + $75 instalación única)')" class="w-full py-3 px-4 rounded-xl bg-gradient-to-r from-sangre to-sangre-light hover:scale-105 text-white font-bold text-xs shadow-lg shadow-sangre/30 transition-all cursor-pointer">
+                  Solicitar Plan Crecimiento
+                </button>
+                <button onclick="addToCalculator('redes', 'crecimiento')" class="w-full py-2 px-4 rounded-xl text-viento hover:bg-slate-800/50 text-xs font-medium transition-colors cursor-pointer">
+                  + Agregar al cotizador
+                </button>
+              </div>
+            </div>
+
+            <!-- Plan Pro -->
+            <div class="bg-slate-900 border border-slate-800 rounded-3xl p-6 flex flex-col justify-between shadow-xl hover:border-slate-700 transition-all">
+              <div>
+                <div class="flex items-center justify-between mb-3">
+                  <span class="text-xs font-bold uppercase tracking-wider text-slate-400">Nivel 3</span>
+                  <span class="text-xs font-semibold bg-slate-800 text-slate-300 px-2.5 py-1 rounded-lg">28–30 al mes</span>
+                </div>
+                <h4 class="font-serif font-bold text-xl text-white mb-2">Plan Pro</h4>
+                <div class="my-4 pb-4 border-b border-slate-800">
+                  <div class="flex items-baseline gap-1.5">
+                    <span class="font-extrabold text-4xl text-white">$195</span>
+                    <span class="text-slate-400 text-sm font-medium">/ mes</span>
+                  </div>
+                  <p class="text-[11px] text-rose-300 mt-1">+ $75 instalación inicial (pago único)</p>
+                </div>
+                <p class="text-xs text-slate-300 leading-relaxed mb-6">
+                  Publicación diaria (28–30 al mes) en FB e IG + programación de historias y fechas clave.
+                </p>
+              </div>
+              <div class="space-y-2">
+                <button onclick="requestSinglePlan('Mantenimiento de Redes — Plan Pro ($195/mes + $75 instalación única)')" class="w-full py-3 px-4 rounded-xl bg-slate-800 hover:bg-slate-700 text-white font-semibold text-xs border border-slate-700 transition-colors cursor-pointer">
+                  Solicitar Plan Pro
+                </button>
+                <button onclick="addToCalculator('redes', 'pro')" class="w-full py-2 px-4 rounded-xl text-viento hover:bg-slate-800/50 text-xs font-medium transition-colors cursor-pointer">
+                  + Agregar al cotizador
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 2. Creación de Contenido Visual -->
+        <div id="cat-contenido" class="pricing-category">
+          <div class="flex flex-col lg:flex-row lg:items-end justify-between mb-8 pb-4 border-b border-slate-800 gap-4">
+            <div>
+              <span class="text-xs font-bold uppercase tracking-wider text-agua-light">Categoría 02 · Diseño Gráfico y Audiovisual</span>
+              <h3 class="font-serif font-bold text-2xl sm:text-3xl text-white mt-1">
+                Creación de Contenido Visual
+              </h3>
+              <p class="text-xs text-slate-400 mt-1">
+                Paquete cerrado de entrega única o recurrente mensual. Estilo definido con el cliente.
+              </p>
+            </div>
+            <div class="inline-flex items-center gap-2 bg-agua/30 border border-agua-light/40 text-sky-200 px-4 py-2 rounded-2xl text-xs font-semibold shrink-0">
+              <i data-lucide="layers" class="w-4 h-4 text-agua-light shrink-0"></i>
+              <span>Entrega de piezas a medida · Pago único</span>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <!-- Pack Esencial -->
+            <div class="bg-slate-900 border border-slate-800 rounded-3xl p-6 flex flex-col justify-between shadow-xl hover:border-slate-700 transition-all">
+              <div>
+                <div class="flex items-center justify-between mb-3">
+                  <span class="text-xs font-bold uppercase tracking-wider text-slate-400">Nivel 1</span>
+                  <span class="text-xs font-semibold bg-slate-800 text-slate-300 px-2.5 py-1 rounded-lg">7 piezas</span>
+                </div>
+                <h4 class="font-serif font-bold text-xl text-white mb-2">Pack Esencial</h4>
+                <div class="my-4 pb-4 border-b border-slate-800">
+                  <div class="flex items-baseline gap-1.5">
+                    <span class="font-extrabold text-4xl text-white">$95</span>
+                    <span class="text-slate-400 text-xs font-semibold uppercase">pago único</span>
+                  </div>
+                </div>
+                <p class="text-sm font-semibold text-slate-200 mb-6">
+                  6 piezas gráficas + 1 video corto.
+                </p>
+              </div>
+              <div class="space-y-2">
+                <button onclick="requestSinglePlan('Creación de Contenido Visual — Pack Esencial ($95)')" class="w-full py-3 px-4 rounded-xl bg-slate-800 hover:bg-slate-700 text-white font-semibold text-xs border border-slate-700 transition-colors cursor-pointer">
+                  Solicitar Pack Esencial
+                </button>
+                <button onclick="addToCalculator('contenido', 'esencial')" class="w-full py-2 px-4 rounded-xl text-viento hover:bg-slate-800/50 text-xs font-medium transition-colors cursor-pointer">
+                  + Agregar al cotizador
+                </button>
+              </div>
+            </div>
+
+            <!-- Pack Impulso (Destacado) -->
+            <div class="bg-slate-900 border-2 border-agua-light rounded-3xl p-6 flex flex-col justify-between shadow-2xl relative brand-glow-viento">
+              <div class="absolute -top-3 left-1/2 -translate-x-1/2 bg-agua-light text-slate-950 text-[10px] font-extrabold uppercase tracking-wider px-3.5 py-1 rounded-full shadow-md">
+                Más Popular
+              </div>
+              <div>
+                <div class="flex items-center justify-between mb-3">
+                  <span class="text-xs font-bold uppercase tracking-wider text-agua-light">Nivel 2</span>
+                  <span class="text-xs font-semibold bg-agua/40 text-agua-light px-2.5 py-1 rounded-lg">15 piezas</span>
+                </div>
+                <h4 class="font-serif font-bold text-xl text-white mb-2">Pack Impulso</h4>
+                <div class="my-4 pb-4 border-b border-slate-800">
+                  <div class="flex items-baseline gap-1.5">
+                    <span class="font-extrabold text-4xl text-white">$175</span>
+                    <span class="text-slate-400 text-xs font-semibold uppercase">pago único</span>
+                  </div>
+                </div>
+                <p class="text-sm font-semibold text-slate-200 mb-6">
+                  12 piezas gráficas + 3 videos cortos.
+                </p>
+              </div>
+              <div class="space-y-2">
+                <button onclick="requestSinglePlan('Creación de Contenido Visual — Pack Impulso ($175)')" class="w-full py-3 px-4 rounded-xl bg-gradient-to-r from-agua to-agua-light hover:scale-105 text-white font-bold text-xs shadow-lg shadow-agua/40 transition-all cursor-pointer">
+                  Solicitar Pack Impulso
+                </button>
+                <button onclick="addToCalculator('contenido', 'impulso')" class="w-full py-2 px-4 rounded-xl text-viento hover:bg-slate-800/50 text-xs font-medium transition-colors cursor-pointer">
+                  + Agregar al cotizador
+                </button>
+              </div>
+            </div>
+
+            <!-- Pack Campaña Total -->
+            <div class="bg-slate-900 border border-slate-800 rounded-3xl p-6 flex flex-col justify-between shadow-xl hover:border-slate-700 transition-all">
+              <div>
+                <div class="flex items-center justify-between mb-3">
+                  <span class="text-xs font-bold uppercase tracking-wider text-slate-400">Nivel 3</span>
+                  <span class="text-xs font-semibold bg-slate-800 text-slate-300 px-2.5 py-1 rounded-lg">25 piezas</span>
+                </div>
+                <h4 class="font-serif font-bold text-xl text-white mb-2">Pack Campaña Total</h4>
+                <div class="my-4 pb-4 border-b border-slate-800">
+                  <div class="flex items-baseline gap-1.5">
+                    <span class="font-extrabold text-4xl text-white">$280</span>
+                    <span class="text-slate-400 text-xs font-semibold uppercase">pago único</span>
+                  </div>
+                </div>
+                <p class="text-sm font-semibold text-slate-200 mb-6">
+                  20 piezas gráficas + 5 videos cortos.
+                </p>
+              </div>
+              <div class="space-y-2">
+                <button onclick="requestSinglePlan('Creación de Contenido Visual — Pack Campaña Total ($280)')" class="w-full py-3 px-4 rounded-xl bg-slate-800 hover:bg-slate-700 text-white font-semibold text-xs border border-slate-700 transition-colors cursor-pointer">
+                  Solicitar Campaña Total
+                </button>
+                <button onclick="addToCalculator('contenido', 'total')" class="w-full py-2 px-4 rounded-xl text-viento hover:bg-slate-800/50 text-xs font-medium transition-colors cursor-pointer">
+                  + Agregar al cotizador
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3. Páginas Web / Landing Pages -->
+        <div id="cat-web" class="pricing-category">
+          <div class="flex flex-col lg:flex-row lg:items-end justify-between mb-8 pb-4 border-b border-slate-800 gap-4">
+            <div>
+              <span class="text-xs font-bold uppercase tracking-wider text-viento">Categoría 03 · Desarrollo Web</span>
+              <h3 class="font-serif font-bold text-2xl sm:text-3xl text-white mt-1">
+                Páginas Web / Landing Pages
+              </h3>
+              <p class="text-xs text-slate-400 mt-1">
+                Entrega llave en mano de pago único (sin mensualidad obligatoria; dominio personalizado opcional por cuenta del cliente).
+              </p>
+            </div>
+            <div class="inline-flex items-center gap-2 bg-viento/20 border border-viento/40 text-sky-200 px-4 py-2 rounded-2xl text-xs font-semibold shrink-0">
+              <i data-lucide="shield-check" class="w-4 h-4 text-viento shrink-0"></i>
+              <span>Pago único · Sin mensualidad obligatoria</span>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <!-- Landing Express -->
+            <div class="bg-slate-900 border border-slate-800 rounded-3xl p-6 flex flex-col justify-between shadow-xl hover:border-slate-700 transition-all">
+              <div>
+                <div class="flex items-center justify-between mb-3">
+                  <span class="text-xs font-bold uppercase tracking-wider text-slate-400">Versión 1</span>
+                  <span class="text-xs font-semibold bg-slate-800 text-slate-300 px-2.5 py-1 rounded-lg">Hasta 4 secciones</span>
+                </div>
+                <h4 class="font-serif font-bold text-xl text-white mb-2">Landing Express</h4>
+                <div class="my-4 pb-4 border-b border-slate-800">
+                  <div class="flex items-baseline gap-1.5">
+                    <span class="font-extrabold text-4xl text-white">$150</span>
+                    <span class="text-viento text-xs font-bold uppercase">(Pago único)</span>
+                  </div>
+                </div>
+                <p class="text-xs text-slate-300 leading-relaxed mb-6">
+                  Página única (hasta 4 secciones) + botón directo a WhatsApp + entrega rápida.
+                </p>
+              </div>
+              <div class="space-y-2">
+                <button onclick="requestSinglePlan('Páginas Web — Landing Express ($150 Pago único)')" class="w-full py-3 px-4 rounded-xl bg-slate-800 hover:bg-slate-700 text-white font-semibold text-xs border border-slate-700 transition-colors cursor-pointer">
+                  Solicitar Landing Express
+                </button>
+                <button onclick="addToCalculator('web', 'express')" class="w-full py-2 px-4 rounded-xl text-viento hover:bg-slate-800/50 text-xs font-medium transition-colors cursor-pointer">
+                  + Agregar al cotizador
+                </button>
+              </div>
+            </div>
+
+            <!-- Landing Profesional (Destacada) -->
+            <div class="bg-slate-900 border-2 border-viento rounded-3xl p-6 flex flex-col justify-between shadow-2xl relative brand-glow-viento">
+              <div class="absolute -top-3 left-1/2 -translate-x-1/2 bg-gradient-to-r from-viento-dark to-viento text-slate-950 text-[10px] font-extrabold uppercase tracking-wider px-3.5 py-1 rounded-full shadow-md">
+                Recomendada
+              </div>
+              <div>
+                <div class="flex items-center justify-between mb-3">
+                  <span class="text-xs font-bold uppercase tracking-wider text-viento">Versión 2</span>
+                  <span class="text-xs font-semibold bg-viento/20 text-viento px-2.5 py-1 rounded-lg">Hasta 7 secciones</span>
+                </div>
+                <h4 class="font-serif font-bold text-xl text-white mb-2">Landing Profesional</h4>
+                <div class="my-4 pb-4 border-b border-slate-800">
+                  <div class="flex items-baseline gap-1.5">
+                    <span class="font-extrabold text-4xl text-white">$250</span>
+                    <span class="text-viento text-xs font-bold uppercase">(Pago único)</span>
+                  </div>
+                </div>
+                <p class="text-xs text-slate-300 leading-relaxed mb-6">
+                  Página completa (hasta 7 secciones) + galería, preguntas frecuentes y formulario de contacto.
+                </p>
+              </div>
+              <div class="space-y-2">
+                <button onclick="requestSinglePlan('Páginas Web — Landing Profesional ($250 Pago único)')" class="w-full py-3 px-4 rounded-xl bg-gradient-to-r from-viento-dark to-viento hover:scale-105 text-slate-950 font-extrabold text-xs shadow-lg shadow-viento/30 transition-all cursor-pointer">
+                  Solicitar Landing Profesional
+                </button>
+                <button onclick="addToCalculator('web', 'profesional')" class="w-full py-2 px-4 rounded-xl text-viento hover:bg-slate-800/50 text-xs font-medium transition-colors cursor-pointer">
+                  + Agregar al cotizador
+                </button>
+              </div>
+            </div>
+
+            <!-- Landing Avanzada / Catálogo -->
+            <div class="bg-slate-900 border border-slate-800 rounded-3xl p-6 flex flex-col justify-between shadow-xl hover:border-slate-700 transition-all">
+              <div>
+                <div class="flex items-center justify-between mb-3">
+                  <span class="text-xs font-bold uppercase tracking-wider text-slate-400">Versión 3</span>
+                  <span class="text-xs font-semibold bg-slate-800 text-slate-300 px-2.5 py-1 rounded-lg">Hasta 15 ítems</span>
+                </div>
+                <h4 class="font-serif font-bold text-xl text-white mb-2">Landing Avanzada / Catálogo</h4>
+                <div class="my-4 pb-4 border-b border-slate-800">
+                  <div class="flex items-baseline gap-1.5">
+                    <span class="font-extrabold text-4xl text-white">$350</span>
+                    <span class="text-viento text-xs font-bold uppercase">(Pago único)</span>
+                  </div>
+                </div>
+                <p class="text-xs text-slate-300 leading-relaxed mb-6">
+                  Web multi-sección o catálogo interactivo (hasta 15 productos/servicios) + pedido directo por WhatsApp.
+                </p>
+              </div>
+              <div class="space-y-2">
+                <button onclick="requestSinglePlan('Páginas Web — Landing Avanzada / Catálogo ($350 Pago único)')" class="w-full py-3 px-4 rounded-xl bg-slate-800 hover:bg-slate-700 text-white font-semibold text-xs border border-slate-700 transition-colors cursor-pointer">
+                  Solicitar Landing Avanzada
+                </button>
+                <button onclick="addToCalculator('web', 'avanzada')" class="w-full py-2 px-4 rounded-xl text-viento hover:bg-slate-800/50 text-xs font-medium transition-colors cursor-pointer">
+                  + Agregar al cotizador
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Cómo trabajamos -->
+  <section id="como-trabajamos" class="py-20 bg-slate-950 border-b border-slate-800/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-12">
+        <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-sangre/20 border border-sangre/40 text-rose-300 text-xs font-bold tracking-widest uppercase mb-4">
+          <i data-lucide="shield-check" class="w-3.5 h-3.5"></i>
+          <span>Transparencia Total</span>
+        </div>
+        <h2 class="text-3xl sm:text-5xl font-serif font-bold text-white tracking-tight">
+          Cómo trabajamos
+        </h2>
+        <p class="mt-3 text-sm text-slate-300">
+          Condiciones claras desde el primer día para proteger tu tiempo y tu inversión.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-6xl mx-auto">
+        <div class="rounded-3xl p-7 bg-slate-900/90 border border-slate-800">
+          <div class="w-12 h-12 rounded-2xl bg-viento/20 border border-viento/50 flex items-center justify-center text-viento mb-5">
+            <i data-lucide="globe" class="w-6 h-6"></i>
+          </div>
+          <h3 class="font-serif font-bold text-lg text-white mb-2">Modalidad 100% remota</h3>
+          <p class="text-xs text-slate-300 leading-relaxed">
+            En redes sociales trabajamos con el material que el cliente provee; en contenido visual definimos juntos el estilo de cada pieza.
+          </p>
+        </div>
+
+        <div class="rounded-3xl p-7 bg-slate-900/90 border border-slate-800">
+          <div class="w-12 h-12 rounded-2xl bg-sangre/20 border border-sangre/50 flex items-center justify-center text-sangre-light mb-5">
+            <i data-lucide="credit-card" class="w-6 h-6"></i>
+          </div>
+          <h3 class="font-serif font-bold text-lg text-white mb-2">Condición de pago</h3>
+          <p class="text-xs text-slate-300 leading-relaxed">
+            Pago único por paquete o proyecto contratado (sin mensualidad obligatoria ni contratos forzosos en diseño web o packs visuales).
+          </p>
+        </div>
+
+        <div class="rounded-3xl p-7 bg-slate-900/90 border border-slate-800">
+          <div class="w-12 h-12 rounded-2xl bg-agua/40 border border-agua-light/50 flex items-center justify-center text-agua-light mb-5">
+            <i data-lucide="package-check" class="w-6 h-6"></i>
+          </div>
+          <h3 class="font-serif font-bold text-lg text-white mb-2">Entregables llave en mano</h3>
+          <p class="text-xs text-slate-300 leading-relaxed">
+            Cada proyecto se entrega listo para operar; solicitudes o cambios adicionales fuera del alcance acordado se cotizan por separado.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Cotizador Interactivo -->
+  <section id="cotizador" class="py-20 bg-slate-950 border-b border-sangre/30">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-12">
+        <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-slate-900/90 border border-viento/40 text-viento text-xs font-bold tracking-widest uppercase mb-4">
+          <i data-lucide="calculator" class="w-3.5 h-3.5"></i>
+          <span>Arma tu paquete</span>
+        </div>
+        <h2 class="text-3xl sm:text-5xl font-serif font-bold text-white tracking-tight">
+          Cotizador Interactivo
+        </h2>
+        <p class="mt-3 text-sm text-slate-300">
+          Selecciona uno o más servicios, revisa el total y cotiza directamente por WhatsApp.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start max-w-6xl mx-auto">
+        <!-- Selectores (7 cols) -->
+        <div class="lg:col-span-7 space-y-5">
+          <!-- Selector 1: Redes -->
+          <div class="bg-slate-900 border border-slate-800 rounded-2xl p-5">
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+              <label for="calc-redes" class="font-serif font-bold text-sm sm:text-base text-white flex items-center gap-2">
+                <i data-lucide="calendar-check" class="w-4 h-4 text-sangre-light"></i>
+                <span>1. Mantenimiento y Programación de Redes</span>
+              </label>
+              <span class="text-[11px] font-semibold text-rose-300">+$75 instalación única</span>
+            </div>
+            <select id="calc-redes" onchange="updateCalculator()" class="w-full bg-slate-950 border border-slate-700 rounded-xl px-3.5 py-3 text-xs sm:text-sm text-white focus:outline-none focus:border-viento">
+              <option value="none">No incluir por ahora ($0)</option>
+              <option value="basico">Plan Básico — $80/mes (+ $75 instalación inicial)</option>
+              <option value="crecimiento">Plan Crecimiento — $135/mes (+ $75 instalación inicial)</option>
+              <option value="pro">Plan Pro — $195/mes (+ $75 instalación inicial)</option>
+            </select>
+          </div>
+
+          <!-- Selector 2: Contenido Visual -->
+          <div class="bg-slate-900 border border-slate-800 rounded-2xl p-5">
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+              <label for="calc-contenido" class="font-serif font-bold text-sm sm:text-base text-white flex items-center gap-2">
+                <i data-lucide="sparkles" class="w-4 h-4 text-agua-light"></i>
+                <span>2. Creación de Contenido Visual</span>
+              </label>
+              <span class="text-[11px] font-semibold text-slate-400">Pago único</span>
+            </div>
+            <select id="calc-contenido" onchange="updateCalculator()" class="w-full bg-slate-950 border border-slate-700 rounded-xl px-3.5 py-3 text-xs sm:text-sm text-white focus:outline-none focus:border-viento">
+              <option value="none">No incluir por ahora ($0)</option>
+              <option value="esencial">Pack Esencial (6 gráficas + 1 video corto) — $95</option>
+              <option value="impulso">Pack Impulso (12 gráficas + 3 videos cortos) — $175</option>
+              <option value="total">Pack Campaña Total (20 gráficas + 5 videos cortos) — $280</option>
+            </select>
+          </div>
+
+          <!-- Selector 3: Landing Pages -->
+          <div class="bg-slate-900 border border-slate-800 rounded-2xl p-5">
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+              <label for="calc-web" class="font-serif font-bold text-sm sm:text-base text-white flex items-center gap-2">
+                <i data-lucide="layout-template" class="w-4 h-4 text-viento"></i>
+                <span>3. Páginas Web / Landing Pages</span>
+              </label>
+              <span class="text-[11px] font-semibold text-viento">Pago único</span>
+            </div>
+            <select id="calc-web" onchange="updateCalculator()" class="w-full bg-slate-950 border border-slate-700 rounded-xl px-3.5 py-3 text-xs sm:text-sm text-white focus:outline-none focus:border-viento">
+              <option value="none">No incluir por ahora ($0)</option>
+              <option value="express">Landing Express (Hasta 4 secciones) — $150</option>
+              <option value="profesional">Landing Profesional (Hasta 7 secciones) — $250</option>
+              <option value="avanzada">Landing Avanzada / Catálogo (Hasta 15 ítems) — $350</option>
+            </select>
+          </div>
+
+          <!-- Nombre de Negocio Opcional -->
+          <div class="bg-slate-900 border border-slate-800 rounded-2xl p-5">
+            <label for="calc-business" class="block font-semibold text-xs text-slate-300 mb-1.5">
+              Nombre de tu negocio o marca (opcional)
+            </label>
+            <input type="text" id="calc-business" oninput="updateCalculator()" placeholder="Ej. Clínica Dental Panamá / Boutique Casco..." class="w-full bg-slate-950 border border-slate-700 rounded-xl px-3.5 py-2.5 text-xs text-white placeholder:text-slate-500 focus:outline-none focus:border-viento" />
+          </div>
+        </div>
+
+        <!-- Resumen (5 cols) -->
+        <div class="lg:col-span-5 bg-slate-900 border border-viento/30 rounded-3xl p-6 shadow-2xl sticky top-24">
+          <div class="flex items-center justify-between pb-4 border-b border-slate-800">
+            <div>
+              <span class="text-[10px] font-bold uppercase tracking-wider text-viento">Resumen de Cotización</span>
+              <h3 class="font-serif font-bold text-lg text-white mt-0.5">TRINITY ART Digital</h3>
+            </div>
+            <button onclick="resetCalculator()" class="text-xs text-slate-400 hover:text-white underline cursor-pointer">
+              Limpiar
+            </button>
+          </div>
+
+          <div id="calc-items-list" class="py-5 space-y-2.5 text-xs border-b border-slate-800 min-h-[120px]">
+            <p class="text-slate-400 italic">Selecciona uno o más servicios a la izquierda para ver el desglose.</p>
+          </div>
+
+          <div class="py-5 space-y-2.5">
+            <div class="flex items-center justify-between text-xs">
+              <span class="text-slate-300">Pago único / instalación inicial:</span>
+              <span id="total-onetime" class="font-bold text-sm text-white">$0 USD</span>
+            </div>
+            <div class="flex items-center justify-between text-xs">
+              <span class="text-slate-300">Mensualidad (si aplica):</span>
+              <span id="total-monthly" class="font-bold text-sm text-rose-300">$0 USD / mes</span>
+            </div>
+            <div class="pt-3 border-t border-slate-800 flex items-center justify-between">
+              <span class="font-semibold text-xs text-slate-200">Total arranque / primer mes:</span>
+              <span id="total-first-month" class="font-extrabold text-xl text-viento">$0 USD</span>
+            </div>
+          </div>
+
+          <div class="space-y-2.5 pt-2">
+            <button onclick="sendQuoteWhatsApp()" class="w-full py-3.5 px-4 rounded-xl bg-gradient-to-r from-sangre to-sangre-light hover:scale-105 text-white font-bold text-xs flex items-center justify-center gap-2 shadow-lg shadow-sangre/30 transition-all cursor-pointer">
+              <i data-lucide="message-circle" class="w-4 h-4"></i>
+              <span>Enviar cotización por WhatsApp</span>
+            </button>
+            <button onclick="copyQuoteSummary()" class="w-full py-2.5 px-4 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-300 font-medium text-xs flex items-center justify-center gap-2 transition-colors cursor-pointer">
+              <i data-lucide="copy" class="w-3.5 h-3.5"></i>
+              <span>Copiar resumen al portapapeles</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer con Ecosistema Interconectado -->
+  <footer class="bg-slate-950 border-t border-sangre/40 py-12 text-slate-400 text-xs">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-8 pb-10 border-b border-slate-800">
+        
+        <!-- Identidad -->
+        <div class="md:col-span-5 space-y-3">
+          <div class="flex items-center gap-3">
+            <div class="w-9 h-9 rounded-2xl bg-gradient-to-tr from-sangre via-agua-light to-viento p-[2px]">
+              <div class="w-full h-full bg-slate-950 rounded-[14px] flex items-center justify-center text-viento">
+                <i data-lucide="palette" class="w-5 h-5"></i>
+              </div>
+            </div>
+            <div>
+              <span class="font-serif font-bold text-base text-white">TRINITY </span>
+              <span class="font-sans font-light text-base text-viento">ART</span>
+              <span class="ml-1 text-[10px] font-bold uppercase text-rose-300">· Digital</span>
+              <p class="text-[10px] text-slate-400">Tradición · Creatividad · Innovación</p>
+            </div>
+          </div>
+          <p class="text-xs text-slate-400 max-w-sm leading-relaxed">
+            División digital del ecosistema TRINITY ART en Panamá. Mantenimiento de redes, diseño de contenido visual y desarrollo web llave en mano.
+          </p>
+        </div>
+
+        <!-- Enlaces Internos -->
+        <div class="md:col-span-3">
+          <h4 class="font-bold text-white uppercase tracking-wider text-[11px] mb-3">División Digital</h4>
+          <ul class="space-y-2">
+            <li><a href="#soluciones" class="hover:text-viento transition-colors">Menú de Soluciones</a></li>
+            <li><a href="#planes" class="hover:text-viento transition-colors">Planes y Precios</a></li>
+            <li><a href="#como-trabajamos" class="hover:text-viento transition-colors">Cómo trabajamos</a></li>
+            <li><a href="#cotizador" class="hover:text-viento transition-colors">Cotizador</a></li>
+          </ul>
+        </div>
+
+        <!-- Plataformas TRINITY ART -->
+        <div class="md:col-span-4">
+          <h4 class="font-bold text-white uppercase tracking-wider text-[11px] mb-3">Ecosistema TRINITY ART</h4>
+          <ul class="space-y-2.5">
+            <li>
+              <a href="https://trinity-art-landing.vercel.app/" target="_blank" rel="noopener noreferrer" class="group flex items-start gap-2 hover:text-viento transition-colors">
+                <i data-lucide="external-link" class="w-3.5 h-3.5 text-slate-500 group-hover:text-viento shrink-0 mt-0.5"></i>
+                <div>
+                  <span class="font-semibold text-slate-200 group-hover:text-viento">TRINITY ART (Artesanal &amp; Joyería)</span>
+                  <p class="text-[10px] text-slate-500">Tembleques, accesorios de autor y catálogo</p>
+                </div>
+              </a>
+            </li>
+            <li>
+              <a href="https://trinity-art-academic.vercel.app/" target="_blank" rel="noopener noreferrer" class="group flex items-start gap-2 hover:text-viento transition-colors">
+                <i data-lucide="external-link" class="w-3.5 h-3.5 text-slate-500 group-hover:text-viento shrink-0 mt-0.5"></i>
+                <div>
+                  <span class="font-semibold text-slate-200 group-hover:text-viento">Trinity Art Academic (LMS)</span>
+                  <p class="text-[10px] text-slate-500">Capacitación avanzada y asesoría académica</p>
+                </div>
+              </a>
+            </li>
+            <li class="flex items-start gap-2">
+              <i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-viento shrink-0 mt-0.5"></i>
+              <div>
+                <span class="font-semibold text-viento">TRINITY ART Digital (Estás aquí)</span>
+                <p class="text-[10px] text-slate-500">Servicios de redes, contenido y páginas web</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-[11px] text-slate-500">
+        <p>© 2026 TRINITY ART Panamá. Todos los derechos reservados.</p>
+        <p>Precios expresados en Dólares Estadounidenses (USD $).</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Botón Flotante WhatsApp -->
+  <button onclick="openWhatsAppGeneral()" aria-label="Cotizar por WhatsApp" class="fixed bottom-5 right-5 z-50 flex items-center gap-2 bg-gradient-to-r from-sangre to-sangre-light hover:scale-105 text-white font-bold px-4 py-3 rounded-full shadow-2xl transition-all cursor-pointer">
+    <i data-lucide="message-circle" class="w-5 h-5"></i>
+    <span class="hidden sm:inline text-xs">WhatsApp</span>
+  </button>
+
+  <!-- Notificación Toast -->
+  <div id="toast-notification" class="fixed bottom-20 right-5 z-50 hidden bg-slate-900 text-white text-xs px-4 py-2.5 rounded-xl shadow-2xl border border-viento/50 flex items-center gap-2">
+    <i data-lucide="check-circle-2" class="w-4 h-4 text-viento"></i>
+    <span id="toast-message">Acción completada</span>
+  </div>
+
+  <script>
+    lucide.createIcons();
+
+    const WHATSAPP_API_URL = "https://api.whatsapp.com/send";
+
+    // Toggle menú móvil
+    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    mobileMenuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+    mobileMenu.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+    });
+
+    function showToast(msg) {
+      const toast = document.getElementById('toast-notification');
+      document.getElementById('toast-message').textContent = msg;
+      toast.classList.remove('hidden');
+      setTimeout(() => toast.classList.add('hidden'), 3000);
+    }
+
+    // Filtros de categoría
+    function selectTab(category) {
+      document.querySelectorAll('.tab-btn').forEach(btn => {
+        btn.classList.remove('tab-active');
+        btn.classList.add('bg-slate-900', 'text-slate-300');
+      });
+      const activeBtn = document.getElementById('tab-' + category);
+      if (activeBtn) {
+        activeBtn.classList.add('tab-active');
+        activeBtn.classList.remove('bg-slate-900', 'text-slate-300');
+      }
+
+      ['redes', 'contenido', 'web'].forEach(cat => {
+        const el = document.getElementById('cat-' + cat);
+        if (category === 'all' || category === cat) {
+          el.classList.remove('hidden');
+        } else {
+          el.classList.add('hidden');
+        }
+      });
+    }
+
+    // Catálogo oficial
+    const CATALOG = {
+      redes: {
+        basico: { name: 'Redes: Plan Básico (12 al mes)', monthly: 80, oneTime: 75 },
+        crecimiento: { name: 'Redes: Plan Crecimiento (20 al mes)', monthly: 135, oneTime: 75 },
+        pro: { name: 'Redes: Plan Pro (28–30 al mes)', monthly: 195, oneTime: 75 }
+      },
+      contenido: {
+        esencial: { name: 'Contenido: Pack Esencial (6 gráficas + 1 video)', monthly: 0, oneTime: 95 },
+        impulso: { name: 'Contenido: Pack Impulso (12 gráficas + 3 videos)', monthly: 0, oneTime: 175 },
+        total: { name: 'Contenido: Pack Campaña Total (20 gráficas + 5 videos)', monthly: 0, oneTime: 280 }
+      },
+      web: {
+        express: { name: 'Web: Landing Express (Hasta 4 secciones)', monthly: 0, oneTime: 150 },
+        profesional: { name: 'Web: Landing Profesional (Hasta 7 secciones)', monthly: 0, oneTime: 250 },
+        avanzada: { name: 'Web: Landing Avanzada / Catálogo (Hasta 15 ítems)', monthly: 0, oneTime: 350 }
+      }
+    };
+
+    function addToCalculator(category, tier) {
+      const selectEl = document.getElementById('calc-' + category);
+      if (selectEl) {
+        selectEl.value = tier;
+        updateCalculator();
+        document.getElementById('cotizador').scrollIntoView({ behavior: 'smooth' });
+        showToast('Agregado al cotizador');
+      }
+    }
+
+    function resetCalculator() {
+      document.getElementById('calc-redes').value = 'none';
+      document.getElementById('calc-contenido').value = 'none';
+      document.getElementById('calc-web').value = 'none';
+      document.getElementById('calc-business').value = '';
+      updateCalculator();
+    }
+
+    function updateCalculator() {
+      const redesVal = document.getElementById('calc-redes').value;
+      const contenidoVal = document.getElementById('calc-contenido').value;
+      const webVal = document.getElementById('calc-web').value;
+
+      const selectedItems = [];
+      let totalOneTime = 0;
+      let totalMonthly = 0;
+
+      if (redesVal !== 'none') {
+        const item = CATALOG.redes[redesVal];
+        selectedItems.push(item);
+        totalOneTime += item.oneTime;
+        totalMonthly += item.monthly;
+      }
+      if (contenidoVal !== 'none') {
+        const item = CATALOG.contenido[contenidoVal];
+        selectedItems.push(item);
+        totalOneTime += item.oneTime;
+      }
+      if (webVal !== 'none') {
+        const item = CATALOG.web[webVal];
+        selectedItems.push(item);
+        totalOneTime += item.oneTime;
+      }
+
+      const listContainer = document.getElementById('calc-items-list');
+      if (selectedItems.length === 0) {
+        listContainer.innerHTML = '<p class="text-slate-400 italic">Selecciona uno o más servicios a la izquierda para ver el desglose.</p>';
+      } else {
+        listContainer.innerHTML = selectedItems.map(item => {
+          const priceLabel = item.monthly > 0
+            ? `$${item.monthly}/mes + $${item.oneTime} inst.`
+            : `$${item.oneTime} único`;
+          return `
+            <div class="flex items-start justify-between gap-2 bg-slate-950 px-3 py-2 rounded-xl border border-slate-800">
+              <span class="text-slate-200 font-medium">${item.name}</span>
+              <span class="text-viento font-bold whitespace-nowrap">${priceLabel}</span>
+            </div>
+          `;
+        }).join('');
+      }
+
+      document.getElementById('total-onetime').textContent = `$${totalOneTime} USD`;
+      document.getElementById('total-monthly').textContent = `$${totalMonthly} USD / mes`;
+      document.getElementById('total-first-month').textContent = `$${totalOneTime + totalMonthly} USD`;
+    }
+
+    function buildQuoteText() {
+      const redesVal = document.getElementById('calc-redes').value;
+      const contenidoVal = document.getElementById('calc-contenido').value;
+      const webVal = document.getElementById('calc-web').value;
+      const businessName = document.getElementById('calc-business').value.trim();
+
+      const lines = ["Hola TRINITY ART | Digital, me gustaría solicitar la siguiente cotización:"];
+      if (businessName) {
+        lines.push(`Negocio: ${businessName}`);
+      }
+      lines.push("");
+
+      let totalOneTime = 0;
+      let totalMonthly = 0;
+
+      if (redesVal !== 'none') {
+        const item = CATALOG.redes[redesVal];
+        lines.push(`- ${item.name}: $${item.monthly}/mes + $${item.oneTime} instalación inicial`);
+        totalOneTime += item.oneTime;
+        totalMonthly += item.monthly;
+      }
+      if (contenidoVal !== 'none') {
+        const item = CATALOG.contenido[contenidoVal];
+        lines.push(`- ${item.name}: $${item.oneTime} (pago único)`);
+        totalOneTime += item.oneTime;
+      }
+      if (webVal !== 'none') {
+        const item = CATALOG.web[webVal];
+        lines.push(`- ${item.name}: $${item.oneTime} (pago único)`);
+        totalOneTime += item.oneTime;
+      }
+
+      if (totalOneTime === 0 && totalMonthly === 0) {
+        return "Hola TRINITY ART | Digital, me gustaría recibir asesoría sobre sus servicios digitales en Panamá.";
+      }
+
+      lines.push("");
+      lines.push(`Pago único / instalación inicial: $${totalOneTime} USD`);
+      lines.push(`Mensualidad (si aplica): $${totalMonthly} USD / mes`);
+      lines.push(`Total arranque / primer mes: $${totalOneTime + totalMonthly} USD`);
+      lines.push("");
+      lines.push("¿Cómo podemos comenzar?");
+      return lines.join("\n");
+    }
+
+    function openWhatsAppGeneral() {
+      const text = encodeURIComponent("Hola TRINITY ART | Digital, me interesa impulsar la presencia digital de mi negocio. ¿Me pueden brindar información?");
+      window.open(`${WHATSAPP_API_URL}?text=${text}`, '_blank', 'noopener,noreferrer');
+    }
+
+    function requestSinglePlan(planLabel) {
+      const text = encodeURIComponent(`Hola TRINITY ART | Digital, me interesa contratar: ${planLabel}. ¿Cómo podemos iniciar?`);
+      window.open(`${WHATSAPP_API_URL}?text=${text}`, '_blank', 'noopener,noreferrer');
+    }
+
+    function sendQuoteWhatsApp() {
+      const text = encodeURIComponent(buildQuoteText());
+      window.open(`${WHATSAPP_API_URL}?text=${text}`, '_blank', 'noopener,noreferrer');
+    }
+
+    function copyQuoteSummary() {
+      const summaryText = buildQuoteText();
+      const textarea = document.createElement('textarea');
+      textarea.value = summaryText;
+      textarea.style.position = 'fixed';
+      textarea.style.opacity = '0';
+      document.body.appendChild(textarea);
+      textarea.select();
+      try {
+        document.execCommand('copy');
+        showToast('Resumen copiado al portapapeles');
+      } catch (err) {
+        showToast('No se pudo copiar automáticamente');
+      }
+      document.body.removeChild(textarea);
+    }
+  </script>
+</body>
+</html>
